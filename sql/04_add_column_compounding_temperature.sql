@@ -1,0 +1,2 @@
+ALTER TABLE polymer_compound_basic
+ADD COLUMN compounding_temperature NUMERIC;
